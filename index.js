@@ -14,30 +14,13 @@ const { esEmailValido } = require('./utilidades');
 
 
 
-const usuario = new Usuario(
-    "Juan camilo",
-    "juan@gmail.com",
-    true
-);
+const usuario = new Usuario("Juan camilo", "juan@gmail.com", true);
 
-console.log(
-    "Email válido:",
-    esEmailValido(usuario.email)
-);
+console.log("Email válido:", esEmailValido(usuario.email));
 
-const laptop = new Producto(
-    "Laptop",
-    3500000,
-    "Computadores",
-    5
-);
+const laptop = new Producto("Laptop", 3500000, "Computadores", 5);
 
-const mouse = new Producto(
-    "Mouse",
-    80000,
-    "Accesorios",
-    10
-);
+const mouse = new Producto("Mouse", 80000, "Accesorios", 10);
 
 const carrito = new Carrito(usuario);
 
